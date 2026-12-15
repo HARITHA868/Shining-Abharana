@@ -485,3 +485,50 @@ h2 {
     display: block;
     margin: 20px auto;
 }
+/* JavaScript Demo Buttons */
+.js-demo {
+    text-align: center;
+    padding: 30px 15px;
+    margin: 25px auto;
+}
+
+.js-demo h2 {
+    margin-bottom: 20px;
+    color: #8b4513;
+}
+
+.js-demo button {
+    background-color: #8b4513;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.js-demo button:hover {
+    background-color: #c08a45;
+    transform: translateY(-2px);
+}
+/* Embedded Video and Map */
+.embedded-content {
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.embedded-content h2 {
+    margin: 20px 0;
+    color: #8b4513;
+}
+
+.embedded-content iframe {
+    width: 100%;
+    max-width: 650px;
+    height: 350px;
+    border: 0;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}

@@ -41,6 +41,13 @@
             border: 0;
             border-radius: 12px;
         }
+        .library-demo{
+            text-align: center;
+            padding: 20px;
+        }
+        .library-demo p{
+            font-size: 18px;
+        }
     </style>
 </head>
     <body>
@@ -490,6 +497,61 @@ document.getElementById("searchInput")
     <p>Total Items: <span id="cart-count">0</span></p>
 
     <ul id="cart-items"></ul>
+</section>
+<script src="js/script.js"></script>
+<!-- JavaScript Demo Buttons -->
+<section class="js-demo">
+    <h2>Explore Shining Abharana</h2>
+
+    <button onclick="showWelcome()">
+        Welcome
+    </button>
+
+    <button onclick="confirmVisit()">
+        Explore Collection
+    </button>
+
+    <button onclick="askName()">
+        Enter Your Name
+    </button>
+</section>
+<!-- Embedded YouTube Video -->
+<section class="embedded-content">
+    <h2>Jewellery Video</h2>
+
+    <iframe
+        src="https://www.youtube.com/embed/PdJdkoXHN-I"
+        title="Jewellery Collection Video"
+        loading="lazy"
+        allowfullscreen>
+    </iframe>
+
+    <!-- Second iframe: Google Maps -->
+    <h2>Find Us on Google Maps</h2>
+
+    <iframe
+        src="https://maps.google.com/maps?q=jewellery%20shops%20in%20India&output=embed"
+        title="Jewellery Shops Map"
+        loading="lazy">
+    </iframe>
+</section>
+<!-- CDN Library Demonstration -->
+<section class="library-demo">
+    <h2 class="animate__animated animate__fadeIn"
+        style="color: #8b4513; text-align: center;">
+        Discover Our Jewellery
+    </h2>
+
+    <p>
+        <i class="fa-solid fa-gem"></i>
+        Elegant Jewellery for Every Occasion
+    </p>
+    <p id="jewellery-message">
+        Explore our beautiful jewellery collection!
+    </p>
+    <button onclick="changeMessage()">
+        Click to Discover
+    </button>
 </section>
 </body>
 </body>

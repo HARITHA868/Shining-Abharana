@@ -365,3 +365,123 @@ h2 {
     margin: 0 auto;
     border-radius: 10px;
 }
+/* Hide gallery until Rings is clicked */
+#rings-gallery {
+    display: none;
+}
+
+/* Show gallery when clicked */
+#rings-gallery:target {
+    display: block;
+}
+#necklace-gallery{
+    display: none;
+}
+#necklace-gallery:target {
+    display:block;
+}
+#earring-gallery{
+    display:none;
+}
+#earring-gallery:target {
+    display:block;
+}
+#bangles-gallery{
+    display:none;
+}
+#bangles-gallery:target {
+    display:block;
+}
+
+/* Gallery layout */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    padding: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.view-gallery {
+    display: inline-block;
+    background: #641e2b;
+    color: #f5d782;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+.gallery-item {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #e5c878;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(80, 35, 20, 0.10);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery-item h3 {
+    color: #7b1e2b;
+    font-size: 18px;
+}
+
+.gallery-item .price {
+    color: #198754;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.gallery-item button {
+    background: #641e2b;
+    color: #f5d782;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+}
+
+.gallery-item button:hover {
+    background: #8b2635;
+}
+.video-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    aspect-ratio: 16 / 9;
+}
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+}
+#jewellery-video {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+#jewellery-video video {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+}
